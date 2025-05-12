@@ -33,4 +33,6 @@
 # Descargar GIT
 * Se entró a la página https://git-scm.com/
 ![image](https://github.com/user-attachments/assets/91fa31b6-432e-4c05-850e-d3e23658368e)
+* Se descargó e instaló Git con ajustes predeterminados
+![image](https://github.com/user-attachments/assets/884121ba-fc1d-4238-80f5-caeda860cb9d)
 
