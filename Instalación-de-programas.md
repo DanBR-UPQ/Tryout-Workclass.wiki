@@ -1,4 +1,4 @@
-# Descargar cmder
+## Descargar cmder
 * Se entró a la página https://cmder.app/
 
 ![image](https://github.com/user-attachments/assets/1cbc9048-ab32-4d05-af35-321b2f84898b)
@@ -10,7 +10,7 @@
 ***
 
 
-# Instalar Java JDK
+## Instalar Java JDK
 * Se entró a la página https://www.oracle.com/java/technologies/downloads/
 
 ![image](https://github.com/user-attachments/assets/d8416eb0-33fe-4b42-87af-a43349edbabb)
@@ -24,7 +24,7 @@
 ***
 
 
-# Descargar algún IDE
+## Descargar algún IDE
 * Se entró a la página https://www.jetbrains.com/idea/download/?section=windows
 
 ![image](https://github.com/user-attachments/assets/9e3da7ef-99d3-4f0d-93dd-0ee895280497)
@@ -38,11 +38,19 @@
 
 ***
 
-# Descargar GIT
+## Descargar GIT
 * Se entró a la página https://git-scm.com/
 
 ![image](https://github.com/user-attachments/assets/91fa31b6-432e-4c05-850e-d3e23658368e)
 * Se descargó e instaló Git con ajustes predeterminados
 
 ![image](https://github.com/user-attachments/assets/884121ba-fc1d-4238-80f5-caeda860cb9d)
+
+## Creación de cuenta de Github
+* Se entró a la página https://github.com/
+
+![image](https://github.com/user-attachments/assets/b799eee9-11cb-4dad-b7ec-ac072114cc0d)
+* Se Creó una cuenta usando el correo institucional
+
+![image](https://github.com/user-attachments/assets/73f4e914-7d45-4e99-ad50-766526d27ec1)
 
