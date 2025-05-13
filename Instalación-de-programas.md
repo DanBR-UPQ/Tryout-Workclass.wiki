@@ -1,3 +1,9 @@
+# Introducción
+
+En este documento se muestran los pasos que se siguieron para instalar los programas necesarios para programar en Java, para la clase de Programación orientada a objetos.
+
+# Desarrollo 
+
 ## Descargar cmder
 * Se entró a la página https://cmder.app/
 
@@ -54,3 +60,10 @@
 
 ![image](https://github.com/user-attachments/assets/73f4e914-7d45-4e99-ad50-766526d27ec1)
 
+# Resultados
+
+Todos los programas fueron instalados y probados exitosamente.
+
+# Conclusión
+
+Después de realizar los pasos descritos, se cuenta con un ambiente completo para poder programar en Java. Se cuenta con una emuladora de consola, el kit de desarrollo de Java, un IDE para programar en este, así como git e github para poder detectar cambios y subirlos a la nube.
