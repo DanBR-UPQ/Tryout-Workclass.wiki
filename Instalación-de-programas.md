@@ -1,3 +1,5 @@
+_Cuenta de github: https://github.com/DanBR-UPQ_
+
 # Introducción
 
 En este documento se muestran los pasos que se siguieron para instalar los programas necesarios para programar en Java, para la clase de Programación orientada a objetos.
