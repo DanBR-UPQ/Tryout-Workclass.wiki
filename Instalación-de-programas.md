@@ -2,6 +2,9 @@
 
 En este documento se muestran los pasos que se siguieron para instalar los programas necesarios para programar en Java, para la clase de Programación orientada a objetos.
 
+***
+
+
 # Desarrollo 
 
 ## Descargar cmder
@@ -60,9 +63,13 @@ En este documento se muestran los pasos que se siguieron para instalar los progr
 
 ![image](https://github.com/user-attachments/assets/73f4e914-7d45-4e99-ad50-766526d27ec1)
 
+***
+
 # Resultados
 
 Todos los programas fueron instalados y probados exitosamente.
+
+***
 
 # Conclusión
 
