@@ -1,1 +1,1 @@
-Welcome to the Tryout-Workclass wiki!
+Welcome to the Tryout-Classwork wiki!
