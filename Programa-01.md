@@ -39,7 +39,7 @@ git init
 git add .
 git status -s
 git commit -m "se creó HelloWorld.java"
-git status -s (para checar que sei
+git status -s (para checar que se subió correctamente)
 ```
 
 * Creación de cuenta de github
