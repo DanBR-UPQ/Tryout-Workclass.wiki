@@ -2,6 +2,7 @@
 
 Se realizaron las siguientes actividades
 * Crear hola mundo en Java
+
 ```
 public class HelloWorld {
         public static void main (String[] args){
@@ -10,5 +11,19 @@ public class HelloWorld {
 }
 ```
 * Configuración de git
+
+```
+git config --global user.name "(Mi usuario de github)"
+git config --global user.email "(Correo institucional)"
+git config --global --list
+git -M main
+git init
+git add .
+git status -s
+git commit -m "se creó HelloWorld.java"
+git status -s (para checar que sei
+```
+
 * Creación de cuenta de github
-* Conectar con github
+
+Se creó una cuenta en github con el correo institucional
