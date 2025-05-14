@@ -1,7 +1,25 @@
 # Programa 01
 
 Se realizaron las siguientes actividades
-* Crear hola mundo en Java
+
+* En la terminal de cmder, se usaron los siguientes comandos
+
+```
+ls -> Contenido
+cd -> Moverse
+cd (solito) -> Moverse a ~
+cd .. -> Regresar carpeta
+tree -> Arbol
+ll -a -> Lista con carpetas ocultas
+pwd -> Ruta actual
+mkdir -> Crear carpeta
+nano -> Archivo txt
+vim -> Archivo con vim
+cat -> Contenido de archivo
+```
+
+
+* Se creó un hola mundo en Java
 
 ```
 public class HelloWorld {
